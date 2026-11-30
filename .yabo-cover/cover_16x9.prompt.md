@@ -1,0 +1,19 @@
+Use case: ads-marketing.
+Asset type: Bilibili exact 16:9 personal-space companion cover (target 1280x720).
+Input images: no real screen-frame input; GitHub brand logo (product-logos/github.png) is the only reference asset.
+Primary request: Create one complete person-free, clean, Apple-like editorial cover card for a private code-skills repository. No people, no webcam bubbles, no avatars, no fake software UI screenshots. Treat the reference logo only as a small brand anchor.
+Content attribution: main topic is "6 个开发技能收敛到一个私有仓库统一维护、多机同步"; main product is "gyb-cpu/yabo-dev" private GitHub repo; host interface is none; supporting brands are none besides GitHub mark.
+Title text: exact lines "yabo-dev" / "私有技能仓库" in that order; optional subtitle clearly smaller: "6 个开发技能 · 一处维护 · 多机同步"; small product mark: "gyb-cpu/yabo-dev · PRIVATE".
+Composition: title block on the left occupying about 40% of width, vertically centered, two lines large with character height about 12%-15% of canvas, left aligned; a horizontal 3-column x 2-row grid of six small rounded chips on the right occupying about 55% of width, each chip a single skill name; small GitHub logo + "gyb-cpu/yabo-dev · PRIVATE" in the top-right corner; strict editorial alignment with slight overlap; keep title, logo and key results away from edges so they stay readable in feed thumbnails.
+Local portrait composite guard: not applicable — no portrait configured; keep entire cover person-free.
+Mandatory visible background: full-canvas clean warm-white paper base, visible fine grid, a soft pastel color atmosphere of dusty periwinkle + soft lilac + pale pink (hues sampled from GitHub blue and code-tool neutrals, softened to creamy/dusty pastel) glowing gently from the top-left and bottom-right corners, very light grain; atmosphere covers about 26% of canvas and must be clearly visible yet soft — no neon or acid hues, no full-spectrum rainbow, no plain colorless canvas.
+Colour system: warm-white base with pastel atmosphere of dusty periwinkle, soft lilac, pale pink; one keyword chip accent in pale pink-violet behind the word "私有"; every hue creamy/dusty, never neon, acid, or rainbow; body text deep graphite.
+Screen crop plan: no screen object; instead one clean editorial card grid as described, with generous whitespace.
+Screenshot distillation plan: no screenshot input; do not invent or copy any software UI.
+Visual communication plan: one-glance subject is "6 个开发技能，一个私有仓库"; primary evidence is the skill-name chip grid on the right, occupying 55%-70% of the card area; nothing else competes.
+Screen refinement plan: keep six chip labels exact and readable; remove any extra micro text.
+Shadow plan: card chips only, clean light graphite shadow close to `0 18px 44px rgba(30,35,40,0.10)` plus soft contact shadow close to `0 4px 12px rgba(30,35,40,0.06)`.
+Text style: Chinese main title uses fixed Apple-like PingFang SC / SF Pro CJK, medium weight, deep graphite; visible restrained serif accent on the English word "yabo-dev" and on "PRIVATE"; colors: main title deep graphite, subtitle mid-gray, chip text graphite, accent word on pale pastel chip; no random colored words.
+Title decoration: add a soft pastel rounded highlight chip behind the word "私有" and a tiny line label "PRIVATE REPO" under the main title; both aligned to the title grid and relevant to the repo theme.
+Decoration: second decoration is a thin connector line from the title area to the skill chip grid, indicating "one repo → six skills".
+Avoid: full screenshot copy, fake UI, people, avatars, faces, webcam bubbles, watermark, hashtags, unrelated logos, extra showcase frame, white backing card, phone frame, device shell, second container, acid or neon hues, fluorescent color blocks, full-spectrum rainbow gradient, plain colorless background, neon cyberpunk, heavy black shadow, garbled or misspelled skill names.

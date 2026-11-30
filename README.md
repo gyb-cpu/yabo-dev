@@ -1,5 +1,7 @@
 # yabo-dev 私有技能仓库
 
+![yabo-dev 私有技能仓库封面](docs/cover/yabo-dev_4x3.png)
+
 这是 6 个 yabo-dev 开发类 Agent Skill 的唯一维护源。它们覆盖代码库只读盘点、方案制定、任务派发、代码审查、缺陷定位与仓库治理，供个人在多台机器上通过同一个私有仓库安装和更新。
 
 > 本仓库为私有仓库。拉取与安装前需要先在本机登录 GitHub（`gh auth login` 或配置有 `repo` 权限的 PAT）；没有权限时 `npx skills add` 与 `git clone` 都会失败。
