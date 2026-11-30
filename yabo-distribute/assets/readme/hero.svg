@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="616" viewBox="0 0 1600 616" role="img" aria-labelledby="title desc">
+  <title id="title">yabo-distribute</title>
+  <desc id="desc">一句话把任务交给合适的 Agent，并在原会话中继续。支持 Claude Code、WorkBuddy、Antigravity、Codex、OpenCode、DeepSeek Harness、Grok Build、Kimi Code 与 Cursor。</desc>
+  <defs>
+    <radialGradient id="warm" cx="0" cy="0" r="1" gradientTransform="translate(1290 300) scale(520 420)">
+      <stop stop-color="#E5D7C1" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#E5D7C1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cool" cx="0" cy="0" r="1" gradientTransform="translate(120 190) scale(430 390)">
+      <stop stop-color="#EFE4D1" stop-opacity=".75"/>
+      <stop offset="1" stop-color="#EFE4D1" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.5" fill="#17130E" fill-opacity=".18"/>
+    </pattern>
+    <linearGradient id="fadeG" x1="0" y1="72" x2="0" y2="544" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".95"/>
+      <stop offset=".55" stop-color="#ffffff" stop-opacity=".6"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="dotmask"><rect x="956" y="72" width="580" height="472" fill="url(#fadeG)"/></mask>
+    <filter id="sheet" x="-20%" y="-20%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#4A3B2A" flood-opacity=".12"/>
+    </filter>
+    <clipPath id="panel"><rect x="956" y="72" width="580" height="472" rx="10"/></clipPath>
+  </defs>
+
+  <rect width="1600" height="616" rx="20" fill="#F4EBDE"/>
+  <rect width="1600" height="616" rx="20" fill="url(#warm)"/>
+  <rect width="1600" height="616" rx="20" fill="url(#cool)"/>
+
+  <g clip-path="url(#panel)">
+    <rect x="956" y="72" width="580" height="472" fill="url(#dots)" opacity=".55" mask="url(#dotmask)"/>
+    <circle cx="1340" cy="240" r="216" fill="none" stroke="#17130E" stroke-opacity=".14"/>
+    <circle cx="1340" cy="240" r="152" fill="none" stroke="#17130E" stroke-opacity=".1" stroke-dasharray="3 9"/>
+  </g>
+
+  <line x1="926" y1="72" x2="926" y2="544" stroke="#17130E" stroke-opacity=".14"/>
+
+  <text x="64" y="142" fill="#6E6459" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" letter-spacing="4">AGENT SKILL · MULTI-AGENT DISPATCH</text>
+
+  <text x="64" y="276" fill="#17130E" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="96" font-weight="700" letter-spacing="-2">yabo-distribute</text>
+
+  <line x1="66" y1="330" x2="880" y2="330" stroke="#17130E" stroke-opacity=".55" stroke-width="2"/>
+
+  <text x="66" y="390" fill="#2A241C" font-family="Inter, Microsoft YaHei, Segoe UI, sans-serif" font-size="32" font-weight="600">一句话把任务交给合适的 Agent</text>
+  <text x="66" y="434" fill="#7B7166" font-family="Inter, Microsoft YaHei, Segoe UI, sans-serif" font-size="19">自动发现 · 自由选择 · 按用途记忆 · 原会话续接</text>
+
+  <text x="66" y="508" fill="#8A7F73" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13" letter-spacing="1.4">ROLES: REVIEW / CRITIQUE / DIAGNOSE / IMPLEMENT</text>
+  <text x="66" y="536" fill="#9A8E80" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12" letter-spacing="1.8">GYB-CPU · YABO-DISTRIBUTE · V0.7.0</text>
+
+  <g filter="url(#sheet)">
+    <rect x="992" y="88" width="528" height="330" rx="8" fill="#EFE2CD" stroke="#17130E" stroke-opacity=".12"/>
+  </g>
+
+  <g filter="url(#sheet)">
+    <rect x="972" y="112" width="548" height="336" rx="8" fill="#FDF9F1" stroke="#17130E" stroke-opacity=".2" stroke-width="1.5"/>
+  </g>
+
+  <line x1="972" y1="158" x2="1520" y2="158" stroke="#17130E" stroke-opacity=".14"/>
+  <circle cx="998" cy="135" r="5" fill="#C08F63"/>
+  <circle cx="1016" cy="135" r="5" fill="#B3A392"/>
+  <circle cx="1034" cy="135" r="5" fill="#8089C0"/>
+  <text x="1056" y="140" fill="#7A6F63" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12.5" letter-spacing="1.1">SUPPORTED RUNNERS / 9 CLI AGENTS</text>
+
+  <g font-family="Inter, Segoe UI, Arial, sans-serif">
+    <!-- Row 1 -->
+    <rect x="996" y="176" width="158" height="56" rx="6" fill="#F6EFE3" stroke="#17130E" stroke-opacity=".08"/>
+    <circle cx="1012" cy="197" r="4.5" fill="#C08F63"/>
+    <text x="1024" y="202" fill="#17130E" font-size="15.5" font-weight="600">Claude Code</text>
+    <text x="1024" y="221" fill="#7B7166" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11.5">cc / claude</text>
+
+    <rect x="1167" y="176" width="158" height="56" rx="6" fill="#F6EFE3" stroke="#17130E" stroke-opacity=".08"/>
+    <circle cx="1183" cy="197" r="4.5" fill="#6F8369"/>
+    <text x="1195" y="202" fill="#17130E" font-size="15.5" font-weight="600">WorkBuddy</text>
+    <text x="1195" y="221" fill="#7B7166" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11.5">wb / cbc</text>
+
+    <rect x="1338" y="176" width="158" height="56" rx="6" fill="#F6EFE3" stroke="#17130E" stroke-opacity=".08"/>
+    <circle cx="1354" cy="197" r="4.5" fill="#8089C0"/>
+    <text x="1366" y="202" fill="#17130E" font-size="15.5" font-weight="600">Antigravity</text>
+    <text x="1366" y="221" fill="#7B7166" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11.5">agy / anti</text>
+
+    <!-- Row 2 -->
+    <rect x="996" y="244" width="158" height="56" rx="6" fill="#F6EFE3" stroke="#17130E" stroke-opacity=".08"/>
+    <circle cx="1012" cy="265" r="4.5" fill="#5F5549"/>
+    <text x="1024" y="270" fill="#17130E" font-size="15.5" font-weight="600">Codex</text>
+    <text x="1024" y="289" fill="#7B7166" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11.5">codex</text>
+
+    <rect x="1167" y="244" width="158" height="56" rx="6" fill="#F6EFE3" stroke="#17130E" stroke-opacity=".08"/>
+    <circle cx="1183" cy="265" r="4.5" fill="#9A7E5E"/>
+    <text x="1195" y="270" fill="#17130E" font-size="15.5" font-weight="600">OpenCode</text>
+    <text x="1195" y="289" fill="#7B7166" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11.5">opencode</text>
+
+    <rect x="1338" y="244" width="158" height="56" rx="6" fill="#F6EFE3" stroke="#17130E" stroke-opacity=".08"/>
+    <circle cx="1354" cy="265" r="4.5" fill="#5D7491"/>
+    <text x="1366" y="270" fill="#17130E" font-size="15.5" font-weight="600">DeepSeek</text>
+    <text x="1366" y="289" fill="#7B7166" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11.5">dsh / harness</text>
+
+    <!-- Row 3 -->
+    <rect x="996" y="312" width="158" height="56" rx="6" fill="#F6EFE3" stroke="#17130E" stroke-opacity=".08"/>
+    <circle cx="1012" cy="333" r="4.5" fill="#8C6D62"/>
+    <text x="1024" y="338" fill="#17130E" font-size="15.5" font-weight="600">Grok Build</text>
+    <text x="1024" y="357" fill="#7B7166" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11.5">grok</text>
+
+    <rect x="1167" y="312" width="158" height="56" rx="6" fill="#F6EFE3" stroke="#17130E" stroke-opacity=".08"/>
+    <circle cx="1183" cy="333" r="4.5" fill="#6F8369"/>
+    <text x="1195" y="338" fill="#17130E" font-size="15.5" font-weight="600">Kimi Code</text>
+    <text x="1195" y="357" fill="#7B7166" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11.5">kimi</text>
+
+    <rect x="1338" y="312" width="158" height="56" rx="6" fill="#F6EFE3" stroke="#17130E" stroke-opacity=".08"/>
+    <circle cx="1354" cy="333" r="4.5" fill="#8089C0"/>
+    <text x="1366" y="338" fill="#17130E" font-size="15.5" font-weight="600">Cursor</text>
+    <text x="1366" y="357" fill="#7B7166" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11.5">cursor-agent</text>
+  </g>
+
+  <line x1="996" y1="388" x2="1496" y2="388" stroke="#17130E" stroke-opacity=".14"/>
+  <circle cx="1008" cy="414" r="9" fill="none" stroke="#6F8369" stroke-width="1.6"/>
+  <path d="M1004 414l3 3 6-7" fill="none" stroke="#6F8369" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="1028" y="419" fill="#5F5549" font-family="Inter, Microsoft YaHei, Segoe UI, sans-serif" font-size="14">统一 CLI 契约 · 默认最高权限 / 读类角色自动只读</text>
+
+  <g>
+    <rect x="1286" y="468" width="234" height="70" rx="8" fill="#17130E"/>
+    <text x="1308" y="495" fill="#B7AB9B" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" letter-spacing="1.8">ONE SKILL</text>
+    <text x="1308" y="523" fill="#F4EBDE" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="20" font-weight="700">9 Agents · 4 Roles</text>
+  </g>
+
+  <text x="1536" y="574" text-anchor="end" fill="#9A8E80" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" letter-spacing="2.4">YABO DISTRIBUTE / HERO</text>
+</svg>
