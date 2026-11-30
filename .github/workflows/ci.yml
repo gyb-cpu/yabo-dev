@@ -18,12 +18,12 @@ jobs:
         run: |
           # yabo-plan / yabo-bug-fix 当前没有 tests 目录；yabo-distribute 的测试依赖外部 CLI，在 Linux/macOS 上才跑
           for skill in yabo-explore yabo-code-review yabo-govern; do
-            python -m unittest discover -s "$skill/tests" -p "test_*.py" -v || exit 1
+            python -m unittest discover -s "skills/$skill/tests" -p "test_*.py" -v || exit 1
           done
-          python -m unittest discover -s yabo-distribute/tests -p "test_*.py" -v || exit 1
+          python -m unittest discover -s skills/yabo-distribute/tests -p "test_*.py" -v || exit 1
       - name: 结构校验
         run: |
           # 不加 --strict：yabo-distribute 的 description 有源码自带的「超过推荐上限」警告，本次迁移不改技能正文
           for skill in yabo-explore yabo-plan yabo-distribute yabo-code-review yabo-bug-fix yabo-govern; do
-            python tools/validate_skill.py --public --weak-model --universal "$skill" || exit 1
+            python tools/validate_skill.py --public --weak-model --universal "skills/$skill" || exit 1
           done

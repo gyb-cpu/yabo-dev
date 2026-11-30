@@ -1,0 +1,23 @@
+{
+  "name": "yabo-dev",
+  "metadata": {
+    "description": "6 个 yabo 开发类 Agent Skill：代码库盘点、方案制定、任务派发、代码审查、缺陷定位与仓库治理",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "yabo-dev",
+      "description": "6 个开发类技能，私有仓库分发",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/yabo-explore",
+        "./skills/yabo-plan",
+        "./skills/yabo-distribute",
+        "./skills/yabo-code-review",
+        "./skills/yabo-bug-fix",
+        "./skills/yabo-govern"
+      ]
+    }
+  ]
+}

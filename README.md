@@ -4,6 +4,8 @@
 
 这是 6 个 yabo-dev 开发类 Agent Skill 的唯一维护源。它们覆盖代码库只读盘点、方案制定、任务派发、代码审查、缺陷定位与仓库治理，供个人在多台机器上通过同一个私有仓库安装和更新。
 
+仓库采用标准技能仓库布局：技能位于 `skills/<name>/SKILL.md`，根部的 `.claude-plugin/marketplace.json` 声明插件市场清单；`npx skills add` 与 Claude Code 的 `/plugin marketplace add` 都能按标准方式发现这些技能。
+
 > 本仓库为私有仓库。拉取与安装前需要先在本机登录 GitHub（`gh auth login` 或配置有 `repo` 权限的 PAT）；没有权限时 `npx skills add` 与 `git clone` 都会失败。
 
 ## 有什么用（Overview）
@@ -33,10 +35,21 @@ gh auth login
 请帮我安装这个 Skill：https://github.com/gyb-cpu/yabo-dev
 ```
 
-或用命令行安装单个技能（以 `yabo-explore` 为例）：
+或用命令行安装（私有仓库会使用本机已配置的 GitHub 凭据）：
 
 ```bash
-npx skills add gyb-cpu/yabo-dev --skill yabo-explore
+npx skills add gyb-cpu/yabo-dev --all -g
+npx skills add gyb-cpu/yabo-dev --skill yabo-explore -g
+npx skills add gyb-cpu/yabo-dev --list
+```
+
+上面第一条安装全部 6 个技能到所有检测到的 Agent（全局），第二条只装 `yabo-explore`，第三条列出仓库里的全部技能。
+
+Claude Code 也可以按插件市场方式安装：
+
+```text
+/plugin marketplace add gyb-cpu/yabo-dev
+/plugin install yabo-dev@yabo-dev
 ```
 
 要把 6 个技能一次性分发到四个宿主目录，克隆本仓库后运行随附脚本：
@@ -88,15 +101,15 @@ python ~/yabo-dev/scripts/sync_installs.py --copy-to ~/.dsh/skills ~/.claude/ski
 
 ```powershell
 python -m unittest discover -s tests -p "test_*.py" -v
-python -m unittest discover -s yabo-explore/tests -p "test_*.py" -v
-python -m unittest discover -s yabo-code-review/tests -p "test_*.py" -v
-python -m unittest discover -s yabo-govern/tests -p "test_*.py" -v
+python -m unittest discover -s skills/yabo-explore/tests -p "test_*.py" -v
+python -m unittest discover -s skills/yabo-code-review/tests -p "test_*.py" -v
+python -m unittest discover -s skills/yabo-govern/tests -p "test_*.py" -v
 ```
 
 `yabo-distribute` 的测试依赖模拟外部 Agent CLI，在 Windows 上会因 `[WinError 193]` 大量失败（源工作区同样如此，属已知环境限制，macOS/Linux 为实际支持平台），排障时再单独跑：
 
 ```powershell
-python -m unittest discover -s yabo-distribute/tests -p "test_*.py" -v
+python -m unittest discover -s skills/yabo-distribute/tests -p "test_*.py" -v
 ```
 
 从仓库根用 `-s .` 发现不到各技能里的测试（缺少 `__init__.py` 递归包），必须按上面每个技能目录分别跑。
@@ -104,7 +117,7 @@ python -m unittest discover -s yabo-distribute/tests -p "test_*.py" -v
 结构校验（校验器随仓库放在 `tools/`，避免依赖外部副本）：
 
 ```powershell
-python tools/validate_skill.py --public --weak-model --universal yabo-explore
+python tools/validate_skill.py --public --weak-model --universal skills/yabo-explore
 # 其余 5 个技能同理
 ```
 

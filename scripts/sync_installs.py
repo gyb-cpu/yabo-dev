@@ -52,6 +52,14 @@ def repo_root() -> Path:
     return root
 
 
+def skills_root(root: Path) -> Path:
+    """标准技能仓库把各技能放在 skills/ 子目录下。"""
+    directory = root / "skills"
+    if not directory.is_dir():
+        raise SyncError(f"未找到技能目录：{directory}")
+    return directory
+
+
 def is_managed(path: Path) -> bool:
     return path.name in MANAGED_SKILLS
 
@@ -111,7 +119,7 @@ def copy_skill(src: Path, host_dir: Path) -> None:
         shutil.copy2(file_path, target)
 
 
-def check_installs(root: Path, hosts: list[Path]) -> int:
+def check_installs(source: Path, hosts: list[Path]) -> int:
     problems = 0
     for host in hosts:
         host = host.expanduser().resolve()
@@ -120,7 +128,7 @@ def check_installs(root: Path, hosts: list[Path]) -> int:
             problems += 1
             continue
         for skill in MANAGED_SKILLS:
-            src = root / skill
+            src = source / skill
             dst = host / skill
             if not dst.is_dir() or is_reparse_point(dst):
                 print(f"[缺失] {host.name}/{skill} 不是正常目录")
@@ -143,18 +151,18 @@ def main(argv: list[str] | None = None) -> int:
         parser.error("请提供 --copy-to 或 --check")
 
     try:
-        root = repo_root()
+        source = skills_root(repo_root())
         if args.copy_to:
             for host in args.copy_to:
-                copy_to = host.expanduser().resolve()
+                copy_to = Path(host).expanduser().resolve()
                 for skill in MANAGED_SKILLS:
-                    copy_skill(root / skill, copy_to)
+                    copy_skill(source / skill, copy_to)
                 print(f"已同步：{copy_to}")
         if args.check:
             hosts = [Path(h).expanduser().resolve() for h in (args.copy_to or [])]
             if not hosts:
                 parser.error("--check 需要 --copy-to 指定要检查的宿主目录")
-            if check_installs(root, hosts):
+            if check_installs(source, hosts):
                 return 1
     except SyncError as exc:
         sys.stderr.write(f"错误：{exc}\n")
